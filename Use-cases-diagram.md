@@ -1,0 +1,1 @@
+![diagram use cases](https://github.com/alkaloidbit/gestion_bu/blob/main/docs/diagrams/Projet_bibli_CU_V2.drawio.png)
